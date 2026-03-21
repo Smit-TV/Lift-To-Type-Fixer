@@ -23,6 +23,10 @@ class TalkbackService : AccessibilityService() {
         }
     }
 
+    override fun onLowMemory() {
+        super.onLowMemory()
+    }
+
     override fun onAccessibilityEvent(event: AccessibilityEvent) {}
     override fun onInterrupt() {}
 }

@@ -1,11 +1,13 @@
 <resources>
-    <string name="app_name">Lift To Type Fixer</string>
+    <string name="app_name">GBoard Double Tap Typing Fixer</string>
     <string name="service_summary">Позволяет печатать двойным нажатием в GBoard</string>
     <string name="service_description">
         Данное приложение исправляет проблему с клавиатурой Google GBoard для Jieshuo, Prudence и VoiceBack
         \nИменно невозможность печати двойным нажатием
+        \nВключите это приложение в настройках специальных возможностей
         \nСоздано Smit TV!
         \nВы можете получить исходный код проекта на GitHub:
         \nhttps://github.com/Smit-TV
     </string>
+    <string name="open_a11y">Открыть настройки специальных возможностей</string>
 </resources>

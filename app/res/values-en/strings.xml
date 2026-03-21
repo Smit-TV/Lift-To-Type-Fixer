@@ -1,11 +1,13 @@
 <resources>
-    <string name="app_name">Lift To Type Fixer</string>
+    <string name="app_name">GBoard Double Tap Typing Fixer</string>
     <string name="service_summary">Allows typing with double-tap in GBoard</string>
     <string name="service_description">
         This application fixes an issue with the Google GBoard keyboard for Jieshuo, Prudence, and VoiceBack
         \nSpecifically, the inability to type using double-tap
+        \nEnable it in accessibility settings
         \nCreated by Smit TV!
         \nYou can get the source code of the project on GitHub:
         \nhttps://github.com/Smit-TV
     </string>
+    <string name="open_a11y">Open accessibility settings</string>
 </resources>

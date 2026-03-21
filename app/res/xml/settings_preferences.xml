@@ -1,4 +1,9 @@
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 <Preference
 android:summary="@string/service_description"/>
+    <Preference
+        android:title="@string/open_a11y">
+        <intent
+            android:action="android.settings.ACCESSIBILITY_SETTINGS"/>
+    </Preference>
 </PreferenceScreen>
